@@ -31,3 +31,11 @@
 .related-card p{color:#506261;margin:0;font-size:13px;line-height:1.6}
 .related-card:hover h3{color:var(--coral)}
 @media(max-width:760px){.topic-links{grid-template-columns:1fr}.topic-hero{padding:18px 6vw 0}.topic-lead{font-size:19px}.topic-page .section-pad{padding-top:40px;padding-bottom:40px}}
+
+/* Keep these section titles below the sticky header when navigation wraps. */
+@media (max-width:1000px) {
+  #visit, #conditions { scroll-margin-top:36px; }
+}
+@media (max-width:480px) {
+  #visit, #conditions { scroll-margin-top:80px; }
+}
