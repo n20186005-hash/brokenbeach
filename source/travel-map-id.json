@@ -1,0 +1,141 @@
+{
+  "title": "Peta Wisata Nusa Penida | Broken Beach dan 5 Rute",
+  "h1": "Peta wisata Nusa Penida dari pesisir hingga desa",
+  "desc": "Pilih satu dari lima rute Nusa Penida. Bandingkan 15 tempat, pilihan melihat Broken Beach, jeda bersama anak dan waktu cadangan untuk pulang.",
+  "intro": "Jika ingin melihat lengkung batu Broken Beach, pilih C. Bersama anak kecil, coba D. Sisihkan perjalanan tersendiri untuk pesisir utara, tanjung di timur atau perbukitan pedalaman. Pilih rute atau nama tempat untuk melihat rencana.",
+  "routes": [
+    {
+      "name": "Budaya",
+      "hours": "3–4",
+      "lead": "Susuri pesisir utara dari Ped ke arah timur hingga Suana. Jika tertarik pada kehidupan umat dan suasana pelabuhan, minta pengemudi mengecek pembatasan upacara sebelum berangkat dan menjemput di titik terakhir. Berpakaian sopan sesuai aturan setempat.",
+      "stops": [
+        [
+          "Pura Dalem Ped",
+          "20–30",
+          "Mulai pagi di Ped. Tanyakan kepada petugas di mana pengunjung boleh berdiri di luar pura. Kosongkan jalur prosesi."
+        ],
+        [
+          "Sampalan",
+          "20–30",
+          "Sisihkan 15–25 menit naik mobil. Menjelang siang, amati kesibukan pelabuhan dari jalan umum di luar jalur bongkar muat. Hindari area bertiket."
+        ],
+        [
+          "Pura Goa Giri Putri",
+          "15–25",
+          "Sisihkan 15–30 menit naik mobil ke Suana. Akhiri sebelum makan siang di area umum menuju pura. Tanyakan aturan dan dana punia di sana. Rute ini tidak memasuki gua atau menaiki tangga."
+        ]
+      ]
+    },
+    {
+      "name": "Ekologi",
+      "hours": "2–3",
+      "lead": "Mulai di Pejukutan untuk mengamati alam pesisir pada pagi hari. Sepakati satu titik jemput di parkiran atas yang melayani kedua pantai. Bandingkan batuan terbuka dengan tumbuhan di sisi terlindung. Tetap di jalur resmi saat memotret dari dekat.",
+      "stops": [
+        [
+          "Pejukutan",
+          "15–20",
+          "Awali di jalan desa saat pagi masih sejuk. Dari tempat berhenti yang diizinkan, amati perubahan tutupan pohon menuju pesisir. Minta izin sebelum parkir atau memasuki lahan."
+        ],
+        [
+          "Pantai Diamond",
+          "15–25",
+          "Sediakan 15–35 menit naik mobil dan berjalan ke area atas. Cek biaya di pintu masuk. Saat cahaya pagi menyinari karang putih di laut, amati dari balik pagar. Hindari tangga turun."
+        ],
+        [
+          "Pantai Atuh",
+          "15–25",
+          "Sisihkan 5–15 menit berjalan lewat percabangan atas. Tanyakan apakah akses sudah termasuk. Amati lengkung teluk sebelum terik, lalu kembali ke mobil lewat jalur atas."
+        ]
+      ]
+    },
+    {
+      "name": "Pesisir barat",
+      "hours": "4–5",
+      "lead": "Untuk melihat lengkung batu dan dua bentuk pesisir lainnya, mulai di parkiran Kelingking dan akhiri di parkiran Broken Beach. Sepakati waktu tunggu dan batas waktu pulang dengan pengemudi sebelum meninggalkan parkiran pertama.",
+      "stops": [
+        [
+          "Pantai Kelingking",
+          "20–30",
+          "Mulai pagi di pintu masuk atas. Cek biaya parkir dan area pandang. Potret tanjung dari area umum berpagar tanpa menuruni jalur tebing."
+        ],
+        [
+          "Angel’s Billabong",
+          "10–15",
+          "Sediakan 45–75 menit untuk perjalanan mobil, parkir dan jalan masuk. Cek ketentuan di pos. Amati cekungan batu hanya dari tempat berpagar yang diizinkan saat terang. Kembali jika percikan ombak mencapai jalur."
+        ],
+        [
+          "Broken Beach",
+          "25–40",
+          "Sisihkan 10–20 menit di jalur atas bertanda bila terbuka. Pastikan apakah ada biaya tambahan. Sebelum makan siang, amati lengkung batu dari seberang teluk. Jangan melintasinya. Kembali lewat jalur semula."
+        ]
+      ]
+    },
+    {
+      "name": "Keluarga",
+      "hours": "2–3",
+      "lead": "Dari Toyapakeh ke sisi darat Crystal Bay, pilih perjalanan pagi yang singkat bersama anak. Pesan mobil dengan kursi anak yang sesuai untuk pergi dan pulang. Cek tempat teduh dan toilet sebelum meninggalkan desa.",
+      "stops": [
+        [
+          "Toyapakeh",
+          "10–15",
+          "Bertemu pagi di luar gerbang pelabuhan. Ajak anak menghitung kapal dari area umum yang jauh dari kendaraan dan dermaga. Pastikan titik jemput dengan operator."
+        ],
+        [
+          "Sakti",
+          "20–30",
+          "Sisihkan 10–20 menit naik mobil ke tempat istirahat di desa pada jalur menuju teluk. Singgah sebelum jam makan siang. Tanyakan harga dan bahan kepada pemilik warung sebelum memesan camilan."
+        ],
+        [
+          "Crystal Bay",
+          "30–45",
+          "Sediakan lagi 10–25 menit naik mobil. Cek tarif parkir. Sebelum siang, gambar pulau kecil dari tempat kering jauh dari debur ombak. Gandeng anak dan segera pergi jika air mendekat."
+        ]
+      ]
+    },
+    {
+      "name": "Pedesaan",
+      "hours": "3–4",
+      "lead": "Susuri perbukitan dari Tanglad menuju Sekartaji. Pencinta kain sebaiknya meminta bantuan warga untuk mengatur kunjungan sebelum berangkat. Tanpa undangan, nikmati suasana jalan desa dan hormati ruang kerja pribadi. Siapkan mobil untuk seluruh perjalanan.",
+      "stops": [
+        [
+          "Tanglad",
+          "30–50",
+          "Mulai menjelang siang. Jika perajin berkenan, tanyakan pengaruh pewarna terhadap motif cepuk. Sepakati biaya kunjungan dan minta izin sebelum memotret."
+        ],
+        [
+          "Bukit Teletubbies",
+          "15–25",
+          "Sisihkan 15–30 menit naik mobil ke arah bukit. Cek parkir dan izin masuk di lokasi. Saat pandangan jelas, amati lekuk perbukitan dari tempat singgah resmi. Jangan parkir di tikungan."
+        ],
+        [
+          "Sekartaji",
+          "20–30",
+          "Sediakan 15–30 menit naik mobil. Akhiri sekitar tengah hari dengan makan di warung desa bila buka. Tanyakan harga lebih dulu dan cek jalan pulang bersama pengemudi selagi terang."
+        ]
+      ]
+    }
+  ],
+  "tips": [
+    "Mulai pagi agar ada waktu untuk antre. Durasi dihitung dari titik pertama hingga terakhir, termasuk istirahat. Tambahkan perjalanan ke titik awal, jalan pulang, lapor keberangkatan kapal dan cadangan bila terlambat. Rentang menit merupakan alokasi waktu termasuk jeda di jalan. Sesuaikan dengan pengemudi pada pagi itu.",
+    "Cek prakiraan cuaca dan peringatan laut BMKG sebelum berangkat. Hujan bisa memperlambat perjalanan di jalan sempit dan tidak rata. Batalkan kunjungan ke area terbuka bila jarak pandang berkurang. Pastikan pelabuhan dan batas waktu lapor kepada operator kapal sebelum memesan mobil.",
+    "Bawa uang tunai rupiah untuk pengeluaran kecil. Cek tarif tertulis dan minta bukti pembayaran. Tanyakan penerimaan kartu dan biaya layanan sebelum membayar atau memberi tip. Simpan nomor pengemudi, peta luring, tiket dan data asuransi. Cek aturan paspor dan visa sesuai kewarganegaraan serta simpan salinan identitas dengan aman. Untuk bantuan polisi hubungi 110."
+  ],
+  "faq": [
+    [
+      "Di mana letak lengkung batu?",
+      "Di C3, Broken Beach atau Pasih Uug. Angel’s Billabong adalah cekungan batu di dekatnya. Jangan masuk air di kedua tempat ini, termasuk saat surut."
+    ],
+    [
+      "Bisakah kelima rute ditempuh berjalan kaki?",
+      "Siapkan perjalanan mobil terpisah. Jalur pendek di atas kedua pasang pantai tidak menghubungkan pesisir timur dan barat pulau."
+    ],
+    [
+      "Bagaimana jika kapal pulang berangkat lebih awal?",
+      "Hitung mundur dari batas waktu lapor bersama pengemudi. Lewati Kelingking lebih dulu bila lengkung batu menjadi prioritas. Jika waktu tetap sempit, tinggal di sekitar pelabuhan."
+    ],
+    [
+      "Apakah rute keluarga bisa dilalui kereta bayi?",
+      "Belum ada kepastian jalur tanpa anak tangga sepanjang rute. Cek permukaan tempat turun. Jika pasir atau lalu lintas menghambat perjalanan yang aman, cukup singgah di desa dan lewati teluk."
+    ]
+  ]
+}

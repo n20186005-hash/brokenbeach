@@ -1,0 +1,141 @@
+{
+  "title": "Nusa Penida Travel Map | Broken Beach & 5 Routes",
+  "h1": "Nusa Penida travel map from coast to village",
+  "desc": "Choose one of five Nusa Penida routes. Compare 15 stops, protected viewpoints at Broken Beach when open, family breaks and return buffers.",
+  "intro": "If the rock arch is your priority, choose route C. With small children, try D instead. The north coast, eastern headlands and inland hills each deserve a separate outing. Select a line or a place to see the plan.",
+  "routes": [
+    {
+      "name": "Culture",
+      "hours": "3–4",
+      "lead": "Follow the north coast east from Ped to Suana. For visitors interested in worship and port life, ask a driver to check ceremony restrictions before pickup and collect you at the last stop. Wear modest clothes and follow local dress instructions.",
+      "stops": [
+        [
+          "Pura Dalem Ped",
+          "20–30",
+          "Start in Ped in the morning. Ask the attendant where visitors may stand outside. Leave the procession route clear."
+        ],
+        [
+          "Sampalan",
+          "20–30",
+          "Allow 15–25 min by car. Before lunch, watch the harbour bustle from a public street away from loading lanes. Stay outside ticketed gates."
+        ],
+        [
+          "Pura Goa Giri Putri",
+          "15–25",
+          "Allow 15–30 min by car to Suana. Finish before lunch at the public approach. Ask about restrictions and donations there. Leave the cave and stairs out of this route."
+        ]
+      ]
+    },
+    {
+      "name": "Ecology",
+      "hours": "2–3",
+      "lead": "Start in Pejukutan for a morning of coastal observation. Arrange a single pickup at the shared upper parking area. Look for the contrast between exposed rock and sheltered vegetation. Keep to marked paths even for a close-up.",
+      "stops": [
+        [
+          "Pejukutan",
+          "15–20",
+          "Begin on the village road in the cool of the morning. From a permitted stopping place, notice how tree cover changes towards the coast. Ask before parking or entering any plot."
+        ],
+        [
+          "Diamond Beach",
+          "15–25",
+          "Budget 15–35 min by car and on foot to the upper area. Check charges at the entrance. In morning light, pick out the pale offshore rocks from behind the barrier. Skip the staircase."
+        ],
+        [
+          "Atuh Beach",
+          "15–25",
+          "Allow 5–15 min on foot via the upper junction. Confirm whether access is included. Compare the curve of the bay before the heat builds, then retrace the upper path to your car."
+        ]
+      ]
+    },
+    {
+      "name": "West coast",
+      "hours": "4–5",
+      "lead": "For the arch and two different coastal profiles, start at the Kelingking parking area and finish at the Broken Beach parking area. Agree on waiting time and the return deadline with your driver before leaving the first car park.",
+      "stops": [
+        [
+          "Kelingking Beach",
+          "20–30",
+          "Start early at the upper entrance. Check parking and viewing fees. Frame the headland from the protected public area without taking the cliff trail."
+        ],
+        [
+          "Angel’s Billabong",
+          "10–15",
+          "Allow 45–75 min for the drive, parking and approach. Check the local gate before continuing. View the rock basin only from a permitted protected spot in daylight. Turn back if spray reaches the path."
+        ],
+        [
+          "Broken Beach",
+          "25–40",
+          "Budget 10–20 min on the signed upper path if open. Confirm any additional charge. Before lunch, look across the cove for the arch. Stay off the span and return the way you came."
+        ]
+      ]
+    },
+    {
+      "name": "Families",
+      "hours": "2–3",
+      "lead": "From Toyapakeh to the back of Crystal Bay, keep the morning short with children. Request a suitable child seat when arranging the car and keep it for the return. Check shade and toilet options before leaving the village.",
+      "stops": [
+        [
+          "Toyapakeh",
+          "10–15",
+          "Meet in the morning outside the port gates. Count boats together from the public side, well away from traffic and the quay. Confirm the pickup point with your operator."
+        ],
+        [
+          "Sakti",
+          "20–30",
+          "Allow 10–20 min by car to a village break on the bay road. Stop before the midday rush. Ask a warung about prices and ingredients before ordering a snack."
+        ],
+        [
+          "Crystal Bay",
+          "30–45",
+          "Allow another 10–25 min by car. Check parking fees. Before midday, sketch the offshore islet from dry ground well back from the surf. Hold children’s hands and leave if the water advances."
+        ]
+      ]
+    },
+    {
+      "name": "Village life",
+      "hours": "3–4",
+      "lead": "Trace the hill country from Tanglad towards Sekartaji. Textile enthusiasts should arrange an invitation through a local host before setting out. Without one, enjoy the village streets and leave workshops private. Arrange a car for the whole outing.",
+      "stops": [
+        [
+          "Tanglad",
+          "30–50",
+          "Start midmorning. Ask a willing weaver how cepuk dyes affect the pattern. Agree on any visit fee and ask permission before taking photographs."
+        ],
+        [
+          "Bukit Teletubbies",
+          "15–25",
+          "Allow 15–30 min by car towards the hills. Check parking and access locally. While visibility is clear, follow the folds of the landscape with your eyes from an authorised stop. Never park on a bend."
+        ],
+        [
+          "Sekartaji",
+          "20–30",
+          "Allow 15–30 min by car. Finish around lunch with a village food stop if open. Ask the price first and check the road back with your driver while it is light."
+        ]
+      ]
+    }
+  ],
+  "tips": [
+    "Start early to leave room for queues. The hours run from the first stop to the last and include breaks. Add your approach, return road trip, boat check-in and a delay margin separately. Minute ranges are planning allowances, including stops along the way. Ask a driver to revise them that morning.",
+    "Check BMKG weather and marine warnings before setting out. Rain can slow traffic on narrow, uneven roads. If visibility drops, cancel exposed stops. Confirm the exact port and return check-in with the boat operator before booking a car.",
+    "Carry rupiah for small expenses and ask for posted prices and receipts. Check card acceptance and service charges before paying or tipping. Save the driver’s number, offline map, tickets and insurance details. Check passport and visa rules for your nationality and keep a secure copy of your ID. For police assistance call 110."
+  ],
+  "faq": [
+    [
+      "Which stop has the arch?",
+      "C3, Broken Beach or Pasih Uug. Angel’s Billabong is the nearby rock basin. Neither stop involves entering the water, even at low tide."
+    ],
+    [
+      "Can I walk between the five routes?",
+      "Plan separate drives. The short upper paths at the two beach pairs do not connect the island’s east and west coasts."
+    ],
+    [
+      "What if my return boat leaves early?",
+      "Work back from check-in with your driver. Drop Kelingking first if the arch matters most. If the remaining window is too short, stay near your port."
+    ],
+    [
+      "Is the family route stroller accessible?",
+      "A continuous step-free path is unconfirmed. Check the drop-off surface first. If sand or traffic blocks a safe route, keep the village break and skip the bay."
+    ]
+  ]
+}
